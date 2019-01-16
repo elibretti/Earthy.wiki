@@ -1,5 +1,5 @@
 # MVP List
-1. Hosting on Heroku (08/07/2018)
+### 1. Hosting on Heroku (08/07/2018)
 2. User Sign Up, Login, and guest/demo login (08/08/2018, 2 days)
 * Users can sign up, sign in, and sign out.
 * Users can use the demo login to try out the site.
