@@ -61,7 +61,7 @@
       },
       31: {
         id: 1,
-        title: "Knitted Headband'
+        title: "Knitted Headband"
         descrption: "Grey knitted headband perfect for cold days"
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/headband.jpg":
         shopId: 22,
