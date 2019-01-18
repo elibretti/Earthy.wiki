@@ -44,7 +44,7 @@
       11: {
         id: 1,
         title: "Peace Bracelet"
-        descrption: "Beautiful bracelet wit hornate glass beads"
+        descrption: "Beautiful bracelet with ornate glass beads"
         image_url:  imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/bracelet.jpg"
         shopId: 21
         price: 12.50
