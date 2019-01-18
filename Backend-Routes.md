@@ -38,5 +38,5 @@
 ### `reviews`
 + `GET /api/products/:id/reviews` - returns all reviews for a product
 + `POST /api/products/:id/reviews` - creates a review if logged in
-+ `PATCH /api/products/:product_id/reviews/:id` - edit a review ct if logged in and review author
++ `PATCH /api/products/:product_id/reviews/:id` - edit a review if logged in and review author
 + `DELETE /api/reviews/:id` - remove a review if logged in and review author
