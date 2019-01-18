@@ -1,3 +1,5 @@
+# Sample State
+
 ```js
 {
   entities: {
@@ -17,20 +19,26 @@
       21: {
         id: 1,
         name: "Simply Made"
+        descrption: "Simple and elegant jewlery"
         userId: 11,
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/logo1.jpg"
+        bannerUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/logo1.jpg"
       },
       22: {
         id: 2,
         name: "Handmade Happiness",
+        descrption: "Handmade gifts to make you and those you love happy!"
         userId: 25,
-         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/logo2.jpg"
+        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/logo2.jpg"
+        bannerUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/logo1.jpg"
       },
       23: {
         id: 3,
         name: "SuperKnit",
+        descrption: "Luxury Knitted Goods",
         userId: 11,
-         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/logo3.jpg"
+        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/logo3.jpg"
+        bannerUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/logo1.jpg"
       },
     products: {
       11: {
@@ -87,7 +95,7 @@
         productId: 12,
         quantity: 2
      }
-    },
+    }
   },
   ui: {
     loading: true/false
