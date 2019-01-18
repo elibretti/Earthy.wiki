@@ -77,20 +77,17 @@
       }
     },
     shoppingCart: {
-      1: {
-        id: 1,
-        userId: 11,
-        productId: 21,
-        quantity: 2
-      },
-      23: {
-        id: 23,
-        userId: 25,
-        productId: 31,
+     987: {
+        id: 987,
+        productId: 11,
         quantity: 1
-      }
+     },
+     567: {
+        id: 567,
+        productId: 12,
+        quantity: 2
+     }
     },
-
   },
   ui: {
     loading: true/false
