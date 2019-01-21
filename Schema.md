@@ -5,7 +5,7 @@
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed         |
+| first name      | string    | not null, indexed         |
 | email           | string    | not null, indexed, unique |
 | image_url       | string    | not null                  |
 | password_digest | string    | not null                  |
@@ -26,6 +26,8 @@
 | banner_url  | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+the user id holds the shop owners id
 
 
 ## Products
