@@ -70,4 +70,4 @@ the user id holds the shop owners id
 | updated_at  | datetime  | not null                       |
 
 
-* to be implemented
+*  *to be implemented
