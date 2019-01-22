@@ -40,6 +40,7 @@ the user id holds the shop owners id
 | description | string    | not null                       |
 | image_url   | string    | not null                       |
 | price       | integer   | not null                       |
+| quantity    | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
