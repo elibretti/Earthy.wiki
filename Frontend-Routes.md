@@ -30,6 +30,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `ItemForm`
 + `/items/edit`
   + `ItemForm`
++ `/items`
+  + `ItemIndexComponent`
 + `/items/:itemId`
   + `ItemShow`
 
