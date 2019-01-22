@@ -5,7 +5,7 @@
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| first name      | string    | not null, indexed         |
+| first_name      | string    | not null, indexed         |
 | email           | string    | not null, indexed, unique |
 | image_url       | string    | not null                  |
 | password_digest | string    | not null                  |
