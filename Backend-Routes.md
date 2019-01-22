@@ -9,9 +9,9 @@
 ### `users`
 + `GET /api/users/:id` - for user show page
 + `POST /api/users` - sign up
-+ `PATCH /api/users/:id` - sign up
++ *`PATCH /api/users/:id` - sign up
 
-### `shops`
+### *`shops`
 + `GET /api/shops` - for shop search feature
 + `POST /api/shops` - create a shop
 + `GET /api/shops/:id` - returns a shop
@@ -41,3 +41,5 @@
 + `POST /api/products/:id/reviews` - creates a review if logged in
 + `PATCH /api/products/:product_id/reviews/:id` - edit a review if logged in and review author
 + `DELETE /api/reviews/:id` - remove a review if logged in and review author
+
+***to be implemented
