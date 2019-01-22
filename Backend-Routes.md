@@ -9,6 +9,7 @@
 ### `users`
 + `GET /api/users/:id` - for user show page
 + `POST /api/users` - sign up
++ `PATCH /api/users/:id` - sign up
 
 ### `shops`
 + `GET /api/shops` - for shop search feature
