@@ -14,7 +14,7 @@
 | updated_at      | datetime  | not null                  |
 
 
-## Shops
+## *Shops
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -35,12 +35,12 @@ the user id holds the shop owners id
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| shop_id     | integer   | not null, indexed, foreign key |
+| *shop_id    | integer   | not null, indexed, foreign key |
 | title       | string    | not null, indexed              |
 | description | string    | not null                       |
 | image_url   | string    | not null                       |
 | price       | integer   | not null                       |
-| quantity    | integer   | not null                       |
+| *quantity   | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -68,3 +68,6 @@ the user id holds the shop owners id
 | quantity    | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+
+* to be implemented
