@@ -26,10 +26,9 @@
 ### `products`
 + `GET /api/products` - returns relevant products and for product search (filtered by `data`/`params`)
 + `GET /api/products/:id` - returns product
-+ `POST /api/shops/:shop_id/products` - creates a product if logged in and shop owner
-+ `PATCH /api/shops/:shop_id/products/:id` - edit a product if logged in and shop owner
-+ `DELETE /api/shops/:shop_id/products/:id` - remove a product if logged in and shop owner
-
++ `POST /api/users/:user_id/products` - creates a product if logged in 
++ `PATCH /api/users/:user_id/products/:id` - edit a product if logged in and product creator
++ `DELETE /api/users/:user_id/products/:id` - remove a product if logged in and and product creator
 ### `shopping_cart_items`
 + `GET /api/shopping_cart_items` - returns all shopping cart items
 + `POST /api/shopping_cart_items` - creates shopping cart item
