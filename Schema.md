@@ -51,7 +51,6 @@ the user id holds the shop owners id
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
 | product_id  | integer   | not null, indexed, foreign key |
-| title       | string    | not null                       |
 | body        | string    | not null                       |
 | rating      | integer   | not null                       |
 | created_at  | datetime  | not null                       |
